@@ -196,11 +196,14 @@ https://localhost/api/
 
 ---
 
-## 📸 Screenshots (To Include)
+## Screenshots
 
-* ✅ HTTPS Working
-* ✅ HTTP → HTTPS Redirect
-* ✅ Backend Response via Nginx
+*  Backend running
+  <img width="515" height="452" alt="10" src="https://github.com/user-attachments/assets/ca6739ad-39a7-48c0-bbb0-33ad6edcdae7" />
+
+*  HTPS Working
+*  <img width="700" height="405" alt="20" src="https://github.com/user-attachments/assets/cf46006b-d6db-4a8f-ba34-f16938641308" />
+ 
 
 ---
 
