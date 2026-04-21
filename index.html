@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Secure App</title>
+</head>
+<body>
+    <h1>Secure Server Running via Nginx</h1>
+
+    <button onclick="getAPI()">Call Backend</button>
+
+    <p id="result"></p>
+
+    <script>
+        function getAPI() {
+            fetch('/api/')
+                .then(res => res.text())
+                .then(data => {
+                    document.getElementById('result').innerText = data;
+                });
+        }
+    </script>
+</body>
+</html>
+
