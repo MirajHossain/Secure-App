@@ -197,15 +197,23 @@ https://localhost/api/
 ---
 
 ## Screenshots
+* Nginx Test
+  <img width="1467" height="753" alt="6" src="https://github.com/user-attachments/assets/3b6a089f-e1e1-4851-8f19-bfb47a3c47de" />
+
 
 *  Backend running
+  <img width="1465" height="703" alt="17" src="https://github.com/user-attachments/assets/ffb27d41-3ee5-4e97-9da0-79c7bf0efad6" />
+
   <img width="515" height="452" alt="10" src="https://github.com/user-attachments/assets/ca6739ad-39a7-48c0-bbb0-33ad6edcdae7" />
 
 *  HTPS Working
-*  <img width="700" height="405" alt="20" src="https://github.com/user-attachments/assets/cf46006b-d6db-4a8f-ba34-f16938641308" />
+   <img width="700" height="405" alt="20" src="https://github.com/user-attachments/assets/cf46006b-d6db-4a8f-ba34-f16938641308" />
+
+* SSL Key & Crt
+  <img width="1470" height="750" alt="16" src="https://github.com/user-attachments/assets/d31d0b31-79be-43f6-a803-988b8d568f3f" />
+
  
 
----
 
 ##  Conclusion
 
